@@ -1,1 +1,20 @@
-
+body{
+    background-color: #8800A6;
+    color: #B7FFD3;
+}
+header{
+    background-color: #004D23;
+    color:#B7FFD3;
+}
+main{
+    background-color: #ACFF77;
+    color: #374D3F;
+}
+section{
+    background-color: #FBFF77;
+    color: #374D3F;
+}
+footer{
+    background-color: #663930;
+    color: #F2DFAA;
+}
